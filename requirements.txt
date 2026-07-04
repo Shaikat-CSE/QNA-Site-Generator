@@ -1,0 +1,7 @@
+# Core dependencies
+requests>=2.31.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# Optional - fallback for PDF processing if pdftoppm unavailable
+PyMuPDF>=1.23.0

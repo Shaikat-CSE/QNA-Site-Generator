@@ -1,0 +1,6 @@
+# API Configuration Template
+# Copy this file to config.json and add your actual API key
+
+{
+  "kimi_api_key": "your-kimi-api-key-here"
+}
